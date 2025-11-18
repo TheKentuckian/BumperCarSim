@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+    background: #000;
+}
+
+canvas {
+    display: block;
+}
+
+#ui-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 100;
+}
+
+#hud {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 18px;
+    pointer-events: all;
+}
+
+.hud-item {
+    margin-bottom: 10px;
+}
+
+.label {
+    font-weight: bold;
+    color: #00ff00;
+}
+
+#speed-value, #hits-value {
+    color: #ffff00;
+    font-weight: bold;
+}
+
+.gigachad-toggle {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 2px solid #444;
+}
+
+.gigachad-toggle label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.gigachad-label {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ff0000;
+    text-shadow: 0 0 10px #ff0000;
+    animation: pulse 1s infinite;
+}
+
+#gigachad-mode:checked + .gigachad-label {
+    color: #00ff00;
+    text-shadow: 0 0 20px #00ff00;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+#instructions {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    color: #fff;
+    pointer-events: all;
+}
+
+#instructions h2 {
+    color: #00ff00;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+#instructions p {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+#instructions strong {
+    color: #ffff00;
+}
+
+.gigachad-hint {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 2px solid #444;
+    color: #ff6600;
+    font-weight: bold;
+}

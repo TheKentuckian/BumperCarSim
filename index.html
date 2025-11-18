@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIGACHAD Bumper Car Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-container">
+        <div id="hud">
+            <div class="hud-item">
+                <span class="label">Speed:</span>
+                <span id="speed-value">0</span> km/h
+            </div>
+            <div class="hud-item">
+                <span class="label">Cars Hit:</span>
+                <span id="hits-value">0</span>
+            </div>
+            <div class="hud-item gigachad-toggle">
+                <label>
+                    <input type="checkbox" id="gigachad-mode">
+                    <span class="gigachad-label">💪 GIGACHAD MODE 💪</span>
+                </label>
+            </div>
+        </div>
+
+        <div id="instructions">
+            <h2>Controls</h2>
+            <p><strong>W/↑</strong> - Accelerate</p>
+            <p><strong>S/↓</strong> - Reverse</p>
+            <p><strong>A/←</strong> - Turn Left</p>
+            <p><strong>D/→</strong> - Turn Right</p>
+            <p><strong>Space</strong> - Brake</p>
+            <p class="gigachad-hint">Enable GIGACHAD MODE to send cars FLYING! 🚀</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
