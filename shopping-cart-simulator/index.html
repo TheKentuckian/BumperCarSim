@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-container">
+        <div id="hud" class="hidden">
+            <div class="hud-row">
+                <div class="hud-item big"><span class="label">⏱</span> <span id="time-value">2:00</span></div>
+                <div class="hud-item big"><span class="label">SCORE</span> <span id="score-value">0</span></div>
+                <div class="hud-item"><span id="speed-value">0.0</span> <span class="label">m/s</span></div>
+            </div>
+            <div id="feet-meter">
+                <div class="foot">
+                    <div class="foot-label">L (WASD)</div>
+                    <div class="foot-bar"><div id="left-foot-fill" class="foot-fill"></div></div>
+                </div>
+                <div class="foot">
+                    <div class="foot-label">R (OK L ;)</div>
+                    <div class="foot-bar"><div id="right-foot-fill" class="foot-fill"></div></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="shopping-list" class="hidden">
+            <h3>🛒 Shopping List</h3>
+            <ul id="list-items"></ul>
+        </div>
+
+        <div id="combo-banner" class="hidden"></div>
+
+        <div id="start-screen" class="overlay">
+            <h1>🛒 SHOPPING CART SIMULATOR</h1>
+            <p class="tagline">Grab everything on the list before time runs out!</p>
+            <div class="controls-grid">
+                <div class="control-col">
+                    <h3>👟 LEFT FOOT</h3>
+                    <p><strong>W</strong> — kick / push</p>
+                    <p><strong>A</strong> — plant &amp; pivot left</p>
+                    <p><strong>D</strong> — plant &amp; pivot right</p>
+                    <p><strong>S</strong> — drag foot (brake)</p>
+                </div>
+                <div class="control-col">
+                    <h3>👟 RIGHT FOOT</h3>
+                    <p><strong>O</strong> — kick / push</p>
+                    <p><strong>K</strong> — plant &amp; pivot left</p>
+                    <p><strong>;</strong> — plant &amp; pivot right</p>
+                    <p><strong>L</strong> — drag foot (brake)</p>
+                </div>
+            </div>
+            <p class="tip">Alternate feet for maximum speed — each foot needs a moment to swing back.
+            Pushing with only one foot will slowly veer the cart. Drag one foot to carve a turn.</p>
+            <p class="tip naughty">Bonus points for bowling over seniors and children. They're fine. Probably.</p>
+            <div class="level-picker">
+                <label for="level-select">Level:</label>
+                <select id="level-select"></select>
+            </div>
+            <button id="start-button">START SHOPPING</button>
+        </div>
+
+        <div id="end-screen" class="overlay hidden">
+            <h1 id="end-title">TIME'S UP!</h1>
+            <div id="end-stats"></div>
+            <button id="restart-button">SHOP AGAIN</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/levels/grocery.js"></script>
+    <script src="js/levels/warehouse.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
